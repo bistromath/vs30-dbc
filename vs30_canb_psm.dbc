@@ -1,7 +1,7 @@
 VERSION ""
 
 
-NS_ : 
+NS_ :
 	NS_DESC_
 	CM_
 	BA_DEF_
@@ -41,17 +41,65 @@ VAL_TABLE_ SlidingDoorState 1 "Closed" 0 "Open" ;
 
 
 
-BO_ 161 WheelSpeedRear: 8 ABS
- SG_ WheelMovingRight : 54|2@1+ (1,0) [0|3] "" Vector__XXX
- SG_ WheelMovingLeft : 30|2@1+ (1,0) [0|3] "" Vector__XXX
- SG_ WheelSpeedRight : 16|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
- SG_ WheelSpeedLeft : 40|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+BO_ 161 WheelSpeedLeft: 8 ABS
+ SG_ WheelSpeedFront : 16|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+ SG_ WheelMovingFront : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ WheelSpeedRear : 40|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+ SG_ WheelMovingRear : 54|2@1+ (1,0) [0|3] "" Vector__XXX
 
-BO_ 163 WheelSpeedFront: 8 ABS
- SG_ WheelMovingRight : 54|2@1+ (1,0) [0|3] "" Vector__XXX
- SG_ WheelMovingLeft : 30|2@1+ (1,0) [0|3] "" Vector__XXX
- SG_ WheelSpeedRight : 16|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
- SG_ WheelSpeedLeft : 40|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+BO_ 163 WheelSpeedRight: 8 ABS
+ SG_ WheelSpeedFront : 16|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+ SG_ WheelMovingFront : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ WheelSpeedRear : 40|14@1+ (0.068355,0) [0|1119.859965] "km/h" Vector__XXX
+ SG_ WheelMovingRear : 54|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 152 RoadSpeedFrame: 8 Vector__XXX
+ SG_ VehicleSpeedFast : 28|12@1+ (0.1,0) [0|409.4] "km/h" Vector__XXX
+
+BO_ 177 EngineFrame: 8 Vector__XXX
+ SG_ EngineRunState : 12|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ EngineRPM : 24|16@1+ (1,0) [0|65535] "rpm" Vector__XXX
+
+BO_ 290 SupplyBatteryFrame: 8 Vector__XXX
+ SG_ SupplyVoltage : 0|8@1+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+BO_ 606 FuelGauge: 8 Vector__XXX
+ SG_ FuelLevelPercent : 0|7@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ FuelLevelLitres : 24|10@1+ (0.1,0) [0|102.3] "L" Vector__XXX
+
+BO_ 697 EngineTemperatureFrame: 8 Vector__XXX
+ SG_ CoolantTemperature : 32|8@1+ (1,-40) [-40|214] "degC" Vector__XXX
+
+BO_ 777 OdometerFrame: 8 Vector__XXX
+ SG_ Odometer : 0|24@1+ (0.1,0) [0|999999.9] "km" Vector__XXX
+ SG_ VehicleSpeed : 48|12@1+ (0.1,0) [0|409.4] "km/h" Vector__XXX
+
+BO_ 779 VehicleClock: 8 Vector__XXX
+ SG_ LocalHour : 0|8@1+ (1,0) [0|23] "h" Vector__XXX
+ SG_ LocalMinute : 8|8@1+ (1,0) [0|59] "min" Vector__XXX
+ SG_ LocalSecond : 16|8@1+ (1,0) [0|59] "s" Vector__XXX
+ SG_ LocalDay : 24|8@1+ (1,0) [1|31] "" Vector__XXX
+ SG_ LocalMonth : 32|8@1+ (1,0) [1|12] "" Vector__XXX
+ SG_ LocalYear : 40|8@1+ (1,2000) [2000|2255] "" Vector__XXX
+
+BO_ 1005 GpsMotion: 8 Vector__XXX
+ SG_ GpsSpeed : 0|16@1+ (0.01,0) [0|655.34] "m/s" Vector__XXX
+ SG_ GpsCourse : 16|16@1+ (0.1,0) [0|359.9] "deg" Vector__XXX
+
+BO_ 1007 UtcClock: 8 Vector__XXX
+ SG_ UtcYear : 0|16@1+ (1,0) [0|65534] "" Vector__XXX
+ SG_ UtcMonth : 16|8@1+ (1,0) [1|12] "" Vector__XXX
+ SG_ UtcDay : 24|8@1+ (1,0) [1|31] "" Vector__XXX
+ SG_ UtcHour : 32|8@1+ (1,0) [0|23] "h" Vector__XXX
+ SG_ UtcMinute : 40|8@1+ (1,0) [0|59] "min" Vector__XXX
+ SG_ UtcSecond : 48|16@1+ (0.01,0) [0|59.99] "s" Vector__XXX
+
+BO_ 1011 GpsQuality: 8 Vector__XXX
+ SG_ GpsFix : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1070 FuelAndTemperatureFrame: 8 Vector__XXX
+ SG_ CoolantTemperatureCopy : 0|8@1+ (1,-40) [-40|214] "degC" Vector__XXX
+ SG_ FuelLevelLitresCopy : 37|10@1+ (0.1,0) [0|102.3] "L" Vector__XXX
 
 BO_ 933 SlidingDoorFrame: 8 DoorController
  SG_ SlidingDoorState : 12|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -74,22 +122,27 @@ BO_ 800 PassengerWindowFrame: 8 DoorController
 BO_ 849 RearDoorFrame: 8 DoorController
  SG_ RearDoorState : 0|2@1+ (1,0) [0|3] "" Vector__XXX
 
-BO_ 885 OdometerFrame: 8 Vector__XXX
- SG_ Odometer : 16|32@1+ (0.01,0) [0|42949672.95] "km" Vector__XXX
-
 BO_ 549 HandbrakeFrame: 8 Handbrake
  SG_ HandbrakeState : 16|3@1+ (1,0) [0|0] "" Vector__XXX
 
 
 
-CM_ SG_ 161 WheelMovingRight "Wheel direction, right";
-CM_ SG_ 161 WheelMovingLeft "Wheel direction, left";
-CM_ SG_ 161 WheelSpeedRight "Wheel speed, right, km/h";
-CM_ SG_ 161 WheelSpeedLeft "Wheel speed, left, km/h";
-CM_ SG_ 163 WheelMovingRight "Wheel direction, right";
-CM_ SG_ 163 WheelMovingLeft "Wheel direction, left";
-CM_ SG_ 163 WheelSpeedRight "Wheel speed, right, km/h";
-CM_ SG_ 163 WheelSpeedLeft "Wheel speed, left, km/h";
+CM_ BO_ 161 "Left side. Speeds assume the original tire calibration. Use VehicleSpeed for road speed.";
+CM_ BO_ 163 "Right side. Speeds assume the original tire calibration. Use VehicleSpeed for road speed.";
+CM_ SG_ 152 VehicleSpeedFast "Higher rate copy of VehicleSpeed in 0x309. Raw 4095 unavailable.";
+CM_ SG_ 177 EngineRunState "State 0 precedes zero RPM on shutdown. State 3 can occur while moving.";
+CM_ SG_ 290 SupplyVoltage "Compared with the starter battery monitor during crank and charging.";
+CM_ SG_ 606 FuelLevelPercent "Gauge percent. Bit 7 is a separate flag.";
+CM_ SG_ 606 FuelLevelLitres "Indicated volume. The gauge can remain at full after refueling.";
+CM_ SG_ 697 CoolantTemperature "Inferred from warm-up and PSM scaling. Raw 40 at key-off can be a placeholder. Raw 255 unavailable.";
+CM_ SG_ 777 Odometer "Total distance in tenths of a km. Byte 3 varies independently.";
+CM_ SG_ 777 VehicleSpeed "Road speed. Raw 4095 unavailable.";
+CM_ BO_ 779 "Vehicle local time. Year counted from 2000.";
+CM_ BO_ 1005 "Reject raw 65535 separately for each field. Check GpsFix before using speed or course.";
+CM_ BO_ 1007 "UTC from navigation. Ignore all-ones startup frames. Timestamp can lag reception.";
+CM_ SG_ 1011 GpsFix "Check fix quality and reject outliers during reacquisition.";
+CM_ SG_ 1070 CoolantTemperatureCopy "Slower coolant update. Raw 40 at key-off can be a placeholder. Raw 255 unavailable.";
+CM_ SG_ 1070 FuelLevelLitresCopy "Matches FuelLevelLitres in 0x25E.";
 CM_ SG_ 933 SlidingDoorState "Sliding door state";
 CM_ SG_ 919 DriverDoorState "Driver door state";
 CM_ SG_ 923 PassengerDoorState "Passenger door state";
@@ -98,17 +151,16 @@ CM_ SG_ 775 CentralLockingFlagsB3 "Central locking state";
 CM_ SG_ 794 DriverWindowClosed "Driver window closed flag. Observed 1 when closed, 0 when open. Raw bytes 1-2 little-endian were 0x01e8 closed and 0x2148/0x224a open.";
 CM_ SG_ 800 PassengerWindowClosed "Passenger window closed flag. Observed 1 when closed, 0 when open. Raw bytes 1-2 little-endian were 0x01e8 closed and 0x0148/0x2148/0x224a/0x22dc open.";
 CM_ SG_ 849 RearDoorState "Rear door state";
-CM_ SG_ 885 Odometer "Odometer reading";
 CM_ SG_ 549 HandbrakeState "Handbrake state";
 BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
 BA_DEF_  "BusType" STRING ;
 BA_DEF_DEF_  "MultiplexExtEnabled" "No";
 BA_DEF_DEF_  "BusType" "CAN";
 BA_ "BusType" "CAN";
-VAL_ 161 WheelMovingRight 2 "Reverse" 1 "Forward" 0 "Stopped" ;
-VAL_ 161 WheelMovingLeft 2 "Reverse" 1 "Forward" 0 "Stopped" ;
-VAL_ 163 WheelMovingRight 2 "Reverse" 1 "Forward" 0 "Stopped" ;
-VAL_ 163 WheelMovingLeft 2 "Reverse" 1 "Forward" 0 "Stopped" ;
+VAL_ 161 WheelMovingRear 2 "Reverse" 1 "Forward" 0 "Stopped" ;
+VAL_ 161 WheelMovingFront 2 "Reverse" 1 "Forward" 0 "Stopped" ;
+VAL_ 163 WheelMovingRear 2 "Reverse" 1 "Forward" 0 "Stopped" ;
+VAL_ 163 WheelMovingFront 2 "Reverse" 1 "Forward" 0 "Stopped" ;
 VAL_ 933 SlidingDoorState 1 "Closed" 0 "Open" ;
 VAL_ 919 DriverDoorState 2 "Open" 1 "Closed" ;
 VAL_ 923 PassengerDoorState 2 "Open" 1 "Closed" ;
@@ -117,4 +169,5 @@ VAL_ 800 PassengerWindowClosed 1 "Closed" 0 "Open" ;
 VAL_ 775 CentralLockingFlagsB3 0 "Idle" 1 "Interior_button_lock_request" 10 "Interior_button_unlock_request" 21 "Keyfob_lock_request_(doors_open)" 85 "Keyfob_lock_request_(doors_closed)" 170 "Keyfob_unlock_request" ;
 VAL_ 849 RearDoorState 1 "RearDoorClosed" 2 "RearDoorOpen" ;
 VAL_ 549 HandbrakeState 3 "HandbrakeOn" 4 "HandbrakeOff" ;
-
+VAL_ 177 EngineRunState 0 "OffPhase" 1 "Starting" 2 "IdleSettling" 3 "IdleControl" 4 "Running" ;
+VAL_ 1011 GpsFix 1 "NoFix" 2 "Fix2D" 4 "Fix3D" 15 "Unavailable" ;

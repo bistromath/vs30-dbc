@@ -1,0 +1,14 @@
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+
+# Local recordings and drive-specific reports
+/psm/parked.md
+/psm/parked_ids.csv
+/psm/cold_start.md
+/psm/cold_start.csv
+/psm/drive.md
+/psm/drive.png
+/psm/drive_1s.csv
+/psm/wheel_candidates.dbc
+/psm/*.gz
